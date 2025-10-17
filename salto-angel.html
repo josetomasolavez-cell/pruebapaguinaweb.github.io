@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Salto Ángel - Rutas Tepuy</title> 
+    
+    <link rel="stylesheet" href="style.css"> 
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <header class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-left">
+                <div class="menu-container">
+                    <button class="menu-toggle" id="menu-toggle-btn">
+                        <i class="fas fa-bars"></i>
+                        <span>Destinos</span>
+                    </button>
+                    <nav class="dropdown-menu" id="dropdown-menu">
+                        <a href="salto-angel.html">Salto Ángel</a>
+                        <a href="los-roques.html">Archipiélago Los Roques</a>
+                        <a href="roraima.html">Monte Roraima</a>
+                        <a href="medanos-de-coro.html">Médanos de Coro</a>
+                        <a href="catatumbo.html">Relámpago del Catatumbo</a>
+                    </nav>
+                </div>
+            </div>
+            <div class="navbar-center">
+                <a href="index.html" class="brand-link">
+                    <img src="images/logo.png" alt="Logo Rutas Tepuy" style="height:80px;">
+                    <h1>Rutas Tepuy</h1>
+                </a>
+            </div>
+            <div class="navbar-right">
+                <a href="index.html#contacto" class="btn-contact">Contáctanos</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="destino-main">
+        <section class="destino-header" style="background-image: url('images/salto_angel_cabeza.jpeg');">
+            <div class="destino-header-content">
+                <h1>Salto Ángel</h1>
+                <p>La Caída de Agua Más Alta del Mundo</p>
+            </div>
+        </section>
+        
+        <section class="destino-info">
+            <div class="info-izq">
+                <h2>Una Maravilla Natural Única</h2>
+                <p>Ubicado en el Parque Nacional Canaima, el Salto Ángel (Kerepakupai Vená) es una joya de Venezuela. Con una caída ininterrumpida de 979 metros desde el Auyantepuy, este espectáculo te dejará sin aliento. La aventura implica una travesía en curiara por ríos ancestrales y una caminata por la selva.</p>
+                <h3>Tu Paquete Incluye:</h3>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Vuelos desde y hacia Canaima.</li>
+                    <li><i class="fas fa-ship"></i> Excursión fluvial en curiara por el río Carrao.</li>
+                    <li><i class="fas fa-hiking"></i> Guía local experto de la comunidad Pemón.</li>
+                    <li><i class="fas fa-campground"></i> Noches en campamentos con vista al Salto.</li>
+                    <li><i class="fas fa-utensils"></i> Todas las comidas y bebidas no alcohólicas.</li>
+                </ul>
+                <a href="index.html#contacto" class="btn-main">¡Reserva esta Aventura!</a>
+            </div>
+            <div class="info-der">
+                <img src="images/salto_angel_cuerpo.jpg" alt="Curiara en el río Carrao">
+            </div>
+        </section>
+    </main>
+    
+    <footer class="footer">
+        <img src="images/logo.png" alt="Logo Rutas Tepuy" style="height:80px;">
+        <p>&copy; 2025 Rutas Tepuy. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        document.getElementById('menu-toggle-btn').addEventListener('click', function(event) {
+            document.getElementById('dropdown-menu').classList.toggle('show');
+            event.stopPropagation();
+        });
+        window.onclick = function(event) {
+            if (!event.target.matches('.menu-toggle, .menu-toggle *')) {
+                var dropdowns = document.getElementsByClassName("dropdown-menu");
+                for (var i = 0; i < dropdowns.length; i++) {
+                    var openDropdown = dropdowns[i];
+                    if (openDropdown.classList.contains('show')) {
+                        openDropdown.classList.remove('show');
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>

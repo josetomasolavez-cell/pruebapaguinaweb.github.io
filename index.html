@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rutas Tepuy - Aventuras Inolvidables en Venezuela</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-left">
+                <div class="menu-container">
+                    <button class="menu-toggle" id="menu-toggle-btn">
+                        <i class="fas fa-bars"></i>
+                        <span>Destinos</span>
+                    </button>
+                    <nav class="dropdown-menu" id="dropdown-menu">
+                        <a href="salto-angel.html">Salto Ángel</a>
+                        <a href="los-roques.html">Archipiélago Los Roques</a>
+                        <a href="roraima.html">Monte Roraima</a>
+                        <a href="medanos-de-coro.html">Médanos de Coro</a>
+                        <a href="catatumbo.html">Relámpago del Catatumbo</a>
+                    </nav>
+                </div>
+            </div>
+            <div class="navbar-center">
+                <a href="index.html" class="brand-link">
+                    <img src="images/logo.png" alt="Logo Rutas Tepuy" style="height:80px;">
+                    <h1>Rutas Tepuy</h1>
+                </a>
+            </div>
+            <div class="navbar-right">
+                <a href="#contacto" class="btn-contact">Contáctanos</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Descubre la Magia de Venezuela</h2>
+                <p>Experiencias auténticas en los paisajes más espectaculares del mundo.</p>
+                <a href="#destacados" class="btn-main">Ver Paquetes</a>
+            </div>
+        </section>
+
+        <section id="destacados" class="destacados">
+            <h2 class="section-title">Aventuras Populares</h2>
+            <div class="destacados-grid">
+                <a href="salto-angel.html" class="card-link">
+                    <div class="card">
+                        <img src="images/salto_angel.png" alt="Salto Ángel">
+                        <div class="card-overlay">
+                            <h3>Salto Ángel</h3>
+                            <p>La caída de agua más alta del mundo te espera.</p>
+                        </div>
+                    </div>
+                </a>
+                <a href="los-roques.html" class="card-link">
+                    <div class="card">
+                        <img src="images/los-roques-card.png" alt="Archipiélago Los Roques">
+                        <div class="card-overlay">
+                            <h3>Los Roques</h3>
+                            <p>Un paraíso de aguas cristalinas y arena blanca.</p>
+                        </div>
+                    </div>
+                </a>
+                <a href="roraima.html" class="card-link">
+                    <div class="card">
+                        <img src="images/roraima-card.png" alt="Monte Roraima">
+                        <div class="card-overlay">
+                            <h3>Monte Roraima</h3>
+                            <p>El mundo perdido que inspiró leyendas.</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+        
+        <section id="nosotros" class="about">
+            <div class="about-content">
+                <h2 class="section-title">¿Quiénes Somos?</h2>
+                <p>
+                    <strong>Rutas Tepuy</strong> nació de la pasión por nuestra tierra, Venezuela. Somos un equipo de expertos locales dedicados a crear viajes inolvidables, seguros y responsables. Nuestro objetivo es que te conectes con la naturaleza, la cultura y la gente de nuestro país, mostrándote su belleza oculta con la calidez que nos caracteriza.
+                </p>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact">
+            <h2 class="section-title">Planifiquemos tu Aventura</h2>
+            <p>Ponte en contacto con nosotros para diseñar un viaje a tu medida.</p>
+            <div class="contact-info">
+                <p><i class="fas fa-envelope"></i> <a href="mailto:info@rutastepuy.com">info@rutastepuy.com</a></p>
+                <p><i class="fas fa-phone"></i> <a href="tel:+584121234567">+58 (412) 123-4567</a></p>
+            </div>
+            <div class="social-media">
+                <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon" aria-label="Tiktok"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <img src="images/logo.png" alt="Logo Rutas Tepuy" style="height:80px;">
+        <p>&copy; 2025 Rutas Tepuy. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        document.getElementById('menu-toggle-btn').addEventListener('click', function(event) {
+            document.getElementById('dropdown-menu').classList.toggle('show');
+            event.stopPropagation();
+        });
+
+        window.onclick = function(event) {
+            if (!event.target.matches('.menu-toggle, .menu-toggle *')) {
+                var dropdowns = document.getElementsByClassName("dropdown-menu");
+                for (var i = 0; i < dropdowns.length; i++) {
+                    var openDropdown = dropdowns[i];
+                    if (openDropdown.classList.contains('show')) {
+                        openDropdown.classList.remove('show');
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>

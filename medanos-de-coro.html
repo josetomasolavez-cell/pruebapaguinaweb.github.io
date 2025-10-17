@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Médanos de Coro - Rutas Tepuy</title> 
+    
+    <link rel="stylesheet" href="style.css"> 
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <header class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-left">
+                <div class="menu-container">
+                    <button class="menu-toggle" id="menu-toggle-btn">
+                        <i class="fas fa-bars"></i>
+                        <span>Destinos</span>
+                    </button>
+                    <nav class="dropdown-menu" id="dropdown-menu">
+                        <a href="salto-angel.html">Salto Ángel</a>
+                        <a href="los-roques.html">Archipiélago Los Roques</a>
+                        <a href="roraima.html">Monte Roraima</a>
+                        <a href="medanos-de-coro.html">Médanos de Coro</a>
+                        <a href="catatumbo.html">Relámpago del Catatumbo</a>
+                    </nav>
+                </div>
+            </div>
+            <div class="navbar-center">
+                <a href="index.html" class="brand-link">
+                    <img src="images/logo.png" alt="Logo Rutas Tepuy" style="height:80px;">
+                    <h1>Rutas Tepuy</h1>
+                </a>
+            </div>
+            <div class="navbar-right">
+                <a href="index.html#contacto" class="btn-contact">Contáctanos</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="destino-main">
+        <section class="destino-header" style="background-image: url(images/medano_de_coro_cabeza.jpg);">
+            <div class="destino-header-content">
+                <h1>Médanos de Coro</h1>
+                <p>Un Desierto Dorado en Pleno Caribe</p>
+            </div>
+        </section>
+        
+        <section class="destino-info">
+            <div class="info-izq">
+                <h2>Paisaje de Infinitas Ondulaciones</h2>
+                <p>El Parque Nacional Médanos de Coro ofrece un paisaje surrealista donde dunas de hasta 40 metros de altura se mueven constantemente con el viento. Es el lugar perfecto para sentir la inmensidad del desierto, practicar sandboard y capturar fotografías espectaculares, especialmente durante el atardecer.</p>
+                <h3>Tu Paquete Incluye:</h3>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Traslado desde Coro al parque nacional.</li>
+                    <li><i class="fas fa-hiking"></i> Guía local para recorrer las dunas de forma segura.</li>
+                    <li><i class="fas fa-snowboarding"></i> Alquiler de tablas de sandboard.</li>
+                    <li><i class="fas fa-camera-retro"></i> Paradas en los mejores puntos para fotografías.</li>
+                    <li><i class="fas fa-tint"></i> Hidratación (agua y bebidas refrescantes).</li>
+                </ul>
+                <a href="index.html#contacto" class="btn-main">¡Explora el Desierto!</a>
+            </div>
+            <div class="info-der">
+                <img src="images/medano_de_coro_cuerpo.jpg" alt="Persona haciendo sandboard en los Médanos de Coro">
+            </div>
+        </section>
+    </main>
+    
+    <footer class="footer">
+        <img src="images/logo.png" alt="Logo Rutas Tepuy" style="height:80px;">
+        <p>&copy; 2025 Rutas Tepuy. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        document.getElementById('menu-toggle-btn').addEventListener('click', function(event) {
+            document.getElementById('dropdown-menu').classList.toggle('show');
+            event.stopPropagation();
+        });
+        window.onclick = function(event) {
+            if (!event.target.matches('.menu-toggle, .menu-toggle *')) {
+                var dropdowns = document.getElementsByClassName("dropdown-menu");
+                for (var i = 0; i < dropdowns.length; i++) {
+                    var openDropdown = dropdowns[i];
+                    if (openDropdown.classList.contains('show')) {
+                        openDropdown.classList.remove('show');
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>
